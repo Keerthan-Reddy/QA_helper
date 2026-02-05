@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "QA Agent Extension",
+  "version": "1.0.0",
+  "description": "Chrome extension for QA Agent browser control",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html"
+}
